@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.11](https://github.com/AlessandroZanatta/gatus-sidecar/compare/v0.6.10...v0.6.11) (2026-12-03)
+
+
+### Build
+
+* pin golang build image to exact patch tag ([df2cbae](https://github.com/AlessandroZanatta/gatus-sidecar/commit/df2cbae40891f6bbc2cddf96d0d5e448018c022a))
+
 ## [0.6.10](https://github.com/AlessandroZanatta/gatus-sidecar/compare/v0.6.9...v0.6.10) (2026-11-23)
 
 
