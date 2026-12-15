@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.13](https://github.com/AlessandroZanatta/gatus-sidecar/compare/v0.6.12...v0.6.13) (2026-12-15)
+
+
+### Dependencies
+
+* update module github.com/traefik/traefik/v3 to v3.8.1 ([#56](https://github.com/AlessandroZanatta/gatus-sidecar/issues/56)) ([e2c1608](https://github.com/AlessandroZanatta/gatus-sidecar/commit/e2c16085b0cfd295388bc914caf55d66fcdbfdb1))
+
 ## [0.6.12](https://github.com/AlessandroZanatta/gatus-sidecar/compare/v0.6.11...v0.6.12) (2026-12-08)
 
 
