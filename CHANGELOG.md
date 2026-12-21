@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.14](https://github.com/AlessandroZanatta/gatus-sidecar/compare/v0.6.13...v0.6.14) (2026-12-21)
+
+
+### Dependencies
+
+* update kubernetes to v0.37.4 ([#59](https://github.com/AlessandroZanatta/gatus-sidecar/issues/59)) ([1a4ba66](https://github.com/AlessandroZanatta/gatus-sidecar/commit/1a4ba6626865c8ad8640208932381f20f83eb111))
+
 ## [0.6.13](https://github.com/AlessandroZanatta/gatus-sidecar/compare/v0.6.12...v0.6.13) (2026-12-15)
 
 
