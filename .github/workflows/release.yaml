@@ -38,7 +38,7 @@ jobs:
       tag: ${{ steps.tag.outputs.tag_name || steps.release.outputs.tag_name }}
       version: ${{ steps.tag.outputs.version || steps.release.outputs.version }}
     steps:
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5
+      - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
         id: release
         with:
           config-file: .release-please-config.json
@@ -71,7 +71,7 @@ jobs:
       # workflow will not run again for it. release-please is re-run here instead:
       # it now sees the release commit on main and creates the tag and release
       # that the publish job below builds from.
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5
+      - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
         id: tag
         if: steps.merge.outputs.merged == 'true'
         with:
