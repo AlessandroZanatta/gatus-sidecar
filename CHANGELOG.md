@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.15](https://github.com/AlessandroZanatta/gatus-sidecar/compare/v0.6.14...v0.6.15) (2026-12-28)
+
+
+### Dependencies
+
+* update golang docker tag to v1.27.5 ([#62](https://github.com/AlessandroZanatta/gatus-sidecar/issues/62)) ([9f3c152](https://github.com/AlessandroZanatta/gatus-sidecar/commit/9f3c152270d1d06ff568dc82022cc2c31a5f01d9))
+
 ## [0.6.14](https://github.com/AlessandroZanatta/gatus-sidecar/compare/v0.6.13...v0.6.14) (2026-12-21)
 
 
